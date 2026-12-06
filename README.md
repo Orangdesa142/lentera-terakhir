@@ -1,7 +1,20 @@
-# Lentera Terakhir — The Last Lantern
+# lentera-terakhir
 
-Game point-and-click orisinal (Bahasa Indonesia) untuk bounty make.fun
-**best-point-and-click-game-20261206-2000**.
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Orangdesa142/lentera-terakhir/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Orangdesa142/lentera-terakhir/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Lentera Terakhir — a complete original point and click adventure. Kirana, murid penjaga Mercusuar Cahaya di Pulau Cahaya, must relight the Great Lantern before the night storm arrives.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=1eqdtd88&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
 
 ## Cerita
 
